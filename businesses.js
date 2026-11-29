@@ -5,9 +5,13 @@ const businesses = [
   
   { name: "Art By Carmie", categories: ["Art & Prints"], country: "The Netherlands", description: "A curated collection of Taylor Swift–inspired paintings, each thoughtfully paired with a hand-selected vintage frame. Prints also available.", url: "https://carmieperez.com/", symbol: "A" },
 
+    { name: "Bleach Bae", categories: ["Art & Prints", "Clothing & Apparel"], country: "USA", description: "Hand dyed, one of a kind loungewear and upcycled graphic tees/sweatshirts, along with digital print downloads. Based in Kansas City - go Chiefs!", url: "https://bleachbae.myshopify.com/collections/swiftie/taylor-swift", symbol: "B" },
+
   { name: "Broad Spectrum Designs", categories: ["Art & Prints", "Home & Lifestyle"], country: "USA", description: "Celebrate your favourite lyrics, eras, and unforgettable moments with handcrafted Taylor-inspired gifts and décor.", url: "https://broadspectrumdesigns.com/collections/taylor-inspired", symbol: "B" },
   
   { name: "The Cardigan Department", categories: ["Clothing & Apparel", "Jewellery & Accessories"], country: "UK", description: "Discover unique cardigans, sweaters and knitwear inspired by music, film and pop culture.", url: "https://thecardigandepartment.com/", symbol: "C" },
+
+    { name: "Cato & Co Candles", categories: ["Home & Lifestyle"], country: "USA", description: "Shop hand crafted, ethically made candles inspired by almost every Taylor song.", url: "https://www.catoandcocandles.com/collections/taylor-swift-collection", symbol: "C" },
 
   { name: "Colors4Love", categories: ["Jewellery & Accessories"], country: "USA", description: "Beautiful friendship bracelets to keep the Eras magic going, alongside other fun and colourful jewellery.", url: "https://Colors4LoveDesigns.etsy.com/", symbol: "C" },
   
@@ -28,6 +32,10 @@ const businesses = [
   { name: "Heartly Things", categories: ["Clothing & Apparel", "Jewellery & Accessories"], country: "Germany", description: "Taylor lyric inspired sweatshirts & tees, tote bags, jewellery, phone cases and more.", url: "https://heartlythings.com/collections/miss-americana", symbol: "H" },
 
   { name: "Hébe Jewel", categories: ["Jewellery & Accessories"], country: "Greece", description: "Taylor Swift inspired charms that you can mix and match to create your own personalized necklaces, bracelets, and keychains. Ready-to-wear jewellery also available.", url: "https://hebejewel.com", symbol: "H" },
+
+    { name: "Hey Partay", categories: ["Home & Lifestyle"], country: "USA", description: "Giant friendship bracelet inspired gifts and decor - banners, leis, sashes, bag charms and more!", url: "https://heypartay.com/", symbol: "H" },
+
+    { name: "Lindsayland Designs", categories: ["Jewellery & Accessories"], country: "USA", description: "Swiftie and pop culture inspired enamel pins and keychains on clearance for all remaining stock to go!", url: "https://lindsaylanddesigns.com/collections/enamel-pins", symbol: "L" },
 
   { name: "Little Owlet Art", categories: ["Stationey"], country: "USA", description: "Intricately detailed, hand-drawn, high quality stickers for evert era!", url: "https://littleowletart.com/", symbol: "L" },
 
@@ -66,4 +74,7 @@ const businesses = [
   { name: "Two Lost Girls Art", categories: ["Art & Prints", "Home & Lifestyle", "Jewellery & Accessories", "Stationery"], country: "USA", description: "Shop enamel pins, stickers, puzzles, blankets, jewellery, album-themed bundles and other Swiftie-inspired gifts.", url: "https://twolostgirlsart.com", symbol: "T" },
   
   { name: "Typo Lettering Co.", categories: ["Home & Lifestyle", "Jewellery & Accessories", "Stationery"], country: "USA", description: "Swiftie stickers, magnets, keychains and other gorgeous little things.", url: "https://typoletteringco.etsy.com/", symbol: "T" },
+
+    { name: "WaywardWayne", categories: ["Art & Prints"], country: "Philippines", description: "Beautiful gouache paintings with the original art available to purchase, alongside digital downloads and commissions.", url: "https://ko-fi.com/waywardwayne", symbol: "W" },
+  
 ];
