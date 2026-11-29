@@ -1016,6 +1016,8 @@ h2 em {
   }
 
   .hero {
+    min-height: 0;
+    align-items: start;
     padding-top: 48px;
     padding-bottom: 20px;
   }
