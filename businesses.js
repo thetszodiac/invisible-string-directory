@@ -37,7 +37,7 @@ const businesses = [
 
     { name: "Lindsayland Designs", categories: ["Jewellery & Accessories"], country: "USA", description: "Swiftie and pop culture inspired enamel pins and keychains on clearance for all remaining stock to go!", url: "https://lindsaylanddesigns.com/collections/enamel-pins", symbol: "L" },
 
-  { name: "Little Owlet Art", categories: ["Stationey"], country: "USA", description: "Intricately detailed, hand-drawn, high quality stickers for evert era!", url: "https://littleowletart.com/", symbol: "L" },
+  { name: "Little Owlet Art", categories: ["Stationery"], country: "USA", description: "Intricately detailed, hand-drawn, high quality stickers for evert era!", url: "https://littleowletart.com/", symbol: "L" },
 
   { name: "Little Pond Department", categories: ["Art & Prints", "Jewellery & Accessories"], country: "UK", description: "Jewellery & prints inspired by lyrics, quotes & pop culture magic.", url: "https://littleponddepartment.my.canva.site/", symbol: "L" },
   
